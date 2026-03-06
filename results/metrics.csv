@@ -1,0 +1,7 @@
+seed,val_auc,pos_weight,model_path,split,train_size,val_size
+0,0.7231588097307724,0.5236291289329529,results/models/seed0/best.pt,scaffold,7641,1911
+1,0.7050148247817959,0.5236291289329529,results/models/seed1/best.pt,scaffold,7641,1911
+2,0.7151171098224599,0.5236291289329529,results/models/seed2/best.pt,scaffold,7641,1911
+3,0.6982698467510509,0.5236291289329529,results/models/seed3/best.pt,scaffold,7641,1911
+4,0.7243043069265669,0.5236291289329529,results/models/seed4/best.pt,scaffold,7641,1911
+ensemble_mean,0.7369738393207987,,,scaffold,7641,1911
