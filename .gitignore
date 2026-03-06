@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# environments
+.env
+.venv
+venv/
+conda-meta/
+
+# Mac
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# logs
+*.log
+
+# models
+*.pt
+*.pth
+
+# notebooks
+.ipynb_checkpoints/
+
