@@ -15,10 +15,12 @@ Example predictions for
 Omeprazole, 
 Indobufen, 
 Clopidogrel 
+Aspirin
+Atorvastatin
+
 yield hepatotoxicity probabilities around 0.40, with low-support flags due to limited similarity to the training set. These examples highlight the importance of applicability-domain checks when interpreting GNN predictions on out-of-distribution compounds.
 
-Aspirin	low predicted risk but outside training domain
-Atorvastatin	low predicted risk but outside training domain
+
 #predict molecules
 python src/predict.py \
   --model_dir results/models \
